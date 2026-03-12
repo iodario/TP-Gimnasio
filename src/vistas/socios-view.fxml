@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.SociosController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Label styleClass="section-title" text="Gestión de Socios" />
+
+    <HBox spacing="10.0">
+        <TextField fx:id="txtDniBuscar" promptText="Buscar por DNI" />
+        <Button mnemonicParsing="false" onAction="#buscarPorDni" styleClass="btn-primary" text="Buscar" />
+        <Button mnemonicParsing="false" onAction="#guardarCambios" styleClass="btn-secondary" text="Guardar" />
+    </HBox>
+
+    <TableView fx:id="tablaSocios" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colNombre" prefWidth="300.0" text="Nombre" />
+            <TableColumn fx:id="colMembresia" prefWidth="160.0" text="Membresía" />
+            <TableColumn fx:id="colAcciones" prefWidth="180.0" text="Acciones" />
+        </columns>
+    </TableView>
+</VBox>
